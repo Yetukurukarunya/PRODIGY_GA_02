@@ -1,5 +1,3 @@
-# PRODIGY_GA_02
-Text-to-image generation using a pretrained Stable Diffusion model
 # PRODIGY_GA_02 – Image Generation with Pre-trained Models
 
 ## Project Overview
